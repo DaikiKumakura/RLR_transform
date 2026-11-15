@@ -112,7 +112,7 @@ names(y_xmap_x_res) <- c("lib_size", "y_Xmap_x_actual", "y_Xmap_x_upper", "y_Xma
 ## -------------------------------------------------------------------------------
 y_xmap_x_plot <- ggplot(y_xmap_x_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = y_Xmap_x_actual, colour = "y_Xmap_x_actual"))
 y_xmap_x_plot <- y_xmap_x_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = y_Xmap_x_lower, ymax = y_Xmap_x_upper, fill = "y_Xmap_x_95%CI"))
-y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 y_xmap_x_plot <- y_xmap_x_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 y_xmap_x_plot
 
@@ -163,7 +163,7 @@ names(x_xmap_y_res) <- c("lib_size", "x_Xmap_y_actual", "x_Xmap_y_upper", "x_Xma
 ## -------------------------------------------------------------------------------
 x_xmap_y_plot <- ggplot(x_xmap_y_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = x_Xmap_y_actual, colour = "x_Xmap_y_actual"))
 x_xmap_y_plot <- x_xmap_y_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = x_Xmap_y_lower, ymax = x_Xmap_y_upper, fill = "x_Xmap_x_95%CI"))
-x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 x_xmap_y_plot <- x_xmap_y_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 x_xmap_y_plot
 
@@ -253,7 +253,7 @@ names(y_xmap_x_res) <- c("lib_size", "y_Xmap_x_actual", "y_Xmap_x_upper", "y_Xma
 ## -------------------------------------------------------------------------------
 y_xmap_x_plot <- ggplot(y_xmap_x_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = y_Xmap_x_actual, colour = "y_Xmap_x_actual"))
 y_xmap_x_plot <- y_xmap_x_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = y_Xmap_x_lower, ymax = y_Xmap_x_upper, fill = "y_Xmap_x_95%CI"))
-y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 y_xmap_x_plot <- y_xmap_x_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 y_xmap_x_plot
 
@@ -304,7 +304,7 @@ names(x_xmap_y_res) <- c("lib_size", "x_Xmap_y_actual", "x_Xmap_y_upper", "x_Xma
 ## -------------------------------------------------------------------------------
 x_xmap_y_plot <- ggplot(x_xmap_y_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = x_Xmap_y_actual, colour = "x_Xmap_y_actual"))
 x_xmap_y_plot <- x_xmap_y_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = x_Xmap_y_lower, ymax = x_Xmap_y_upper, fill = "x_Xmap_x_95%CI"))
-x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 x_xmap_y_plot <- x_xmap_y_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 x_xmap_y_plot
 
@@ -395,7 +395,7 @@ names(y_xmap_x_res) <- c("lib_size", "y_Xmap_x_actual", "y_Xmap_x_upper", "y_Xma
 ## -------------------------------------------------------------------------------
 y_xmap_x_plot <- ggplot(y_xmap_x_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = y_Xmap_x_actual, colour = "y_Xmap_x_actual"))
 y_xmap_x_plot <- y_xmap_x_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = y_Xmap_x_lower, ymax = y_Xmap_x_upper, fill = "y_Xmap_x_95%CI"))
-y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 y_xmap_x_plot <- y_xmap_x_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 y_xmap_x_plot
 
@@ -446,7 +446,7 @@ names(x_xmap_y_res) <- c("lib_size", "x_Xmap_y_actual", "x_Xmap_y_upper", "x_Xma
 ## -------------------------------------------------------------------------------
 x_xmap_y_plot <- ggplot(x_xmap_y_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = x_Xmap_y_actual, colour = "x_Xmap_y_actual"))
 x_xmap_y_plot <- x_xmap_y_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = x_Xmap_y_lower, ymax = x_Xmap_y_upper, fill = "x_Xmap_x_95%CI"))
-x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 x_xmap_y_plot <- x_xmap_y_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 x_xmap_y_plot
 
@@ -545,7 +545,7 @@ names(y_xmap_x_res) <- c("lib_size", "y_Xmap_x_actual", "y_Xmap_x_upper", "y_Xma
 ## -------------------------------------------------------------------------------
 y_xmap_x_plot <- ggplot(y_xmap_x_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = y_Xmap_x_actual, colour = "y_Xmap_x_actual"))
 y_xmap_x_plot <- y_xmap_x_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = y_Xmap_x_lower, ymax = y_Xmap_x_upper, fill = "y_Xmap_x_95%CI"))
-y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 y_xmap_x_plot <- y_xmap_x_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 y_xmap_x_plot
 
@@ -596,7 +596,7 @@ names(x_xmap_y_res) <- c("lib_size", "x_Xmap_y_actual", "x_Xmap_y_upper", "x_Xma
 ## -------------------------------------------------------------------------------
 x_xmap_y_plot <- ggplot(x_xmap_y_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = x_Xmap_y_actual, colour = "x_Xmap_y_actual"))
 x_xmap_y_plot <- x_xmap_y_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = x_Xmap_y_lower, ymax = x_Xmap_y_upper, fill = "x_Xmap_x_95%CI"))
-x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 x_xmap_y_plot <- x_xmap_y_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 x_xmap_y_plot
 
@@ -694,7 +694,7 @@ names(y_xmap_x_res) <- c("lib_size", "y_Xmap_x_actual", "y_Xmap_x_upper", "y_Xma
 ## -------------------------------------------------------------------------------
 y_xmap_x_plot <- ggplot(y_xmap_x_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = y_Xmap_x_actual, colour = "y_Xmap_x_actual"))
 y_xmap_x_plot <- y_xmap_x_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = y_Xmap_x_lower, ymax = y_Xmap_x_upper, fill = "y_Xmap_x_95%CI"))
-y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 y_xmap_x_plot <- y_xmap_x_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 y_xmap_x_plot
 
@@ -745,7 +745,7 @@ names(x_xmap_y_res) <- c("lib_size", "x_Xmap_y_actual", "x_Xmap_y_upper", "x_Xma
 ## -------------------------------------------------------------------------------
 x_xmap_y_plot <- ggplot(x_xmap_y_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = x_Xmap_y_actual, colour = "x_Xmap_y_actual"))
 x_xmap_y_plot <- x_xmap_y_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = x_Xmap_y_lower, ymax = x_Xmap_y_upper, fill = "x_Xmap_x_95%CI"))
-x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 x_xmap_y_plot <- x_xmap_y_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 x_xmap_y_plot
 
@@ -843,7 +843,7 @@ names(y_xmap_x_res) <- c("lib_size", "y_Xmap_x_actual", "y_Xmap_x_upper", "y_Xma
 ## -------------------------------------------------------------------------------
 y_xmap_x_plot <- ggplot(y_xmap_x_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = y_Xmap_x_actual, colour = "y_Xmap_x_actual"))
 y_xmap_x_plot <- y_xmap_x_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = y_Xmap_x_lower, ymax = y_Xmap_x_upper, fill = "y_Xmap_x_95%CI"))
-y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+y_xmap_x_plot <- y_xmap_x_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 y_xmap_x_plot <- y_xmap_x_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 y_xmap_x_plot
 
@@ -894,7 +894,7 @@ names(x_xmap_y_res) <- c("lib_size", "x_Xmap_y_actual", "x_Xmap_y_upper", "x_Xma
 ## -------------------------------------------------------------------------------
 x_xmap_y_plot <- ggplot(x_xmap_y_res) + geom_line(size = 1, alpha = 1.5, aes(x = lib_size, y = x_Xmap_y_actual, colour = "x_Xmap_y_actual"))
 x_xmap_y_plot <- x_xmap_y_plot + geom_ribbon(alpha = 0.5, aes(x = lib_size, ymin = x_Xmap_y_lower, ymax = x_Xmap_y_upper, fill = "x_Xmap_x_95%CI"))
-x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+x_xmap_y_plot <- x_xmap_y_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 x_xmap_y_plot <- x_xmap_y_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 x_xmap_y_plot
 

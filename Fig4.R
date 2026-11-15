@@ -83,7 +83,7 @@ para_xmap_didi_plot <- ggplot(para_xmap_didi_res) + geom_line(size = 1,
 															  aes(x = lib_size, y = ParaXmapDidi_actual, colour = "ParaXmapDidi_actual"))
 para_xmap_didi_plot <- para_xmap_didi_plot + geom_ribbon(alpha = 0.5, 
 														 aes(x = lib_size, ymin = ParaXmapDidi_lower, ymax = ParaXmapDidi_upper, fill = "ParaXmapDidi_95%CI"))
-para_xmap_didi_plot <- para_xmap_didi_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+para_xmap_didi_plot <- para_xmap_didi_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 para_xmap_didi_plot <- para_xmap_didi_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 para_xmap_didi_plot
 #fig <- ggplotly()
@@ -141,7 +141,7 @@ didi_xmap_para_plot <- ggplot(didi_xmap_para_res) + geom_line(size = 1,
 															  aes(x = lib_size, y = DidiXmapPara_actual, colour = "DidiXmapPara_actual"))
 didi_xmap_para_plot <- didi_xmap_para_plot + geom_ribbon(alpha = 0.5, 
 														 aes(x = lib_size, ymin = DidiXmapPara_lower, ymax = DidiXmapPara_upper, fill = "DidiXmapPara_95%CI"))
-didi_xmap_para_plot <- didi_xmap_para_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+didi_xmap_para_plot <- didi_xmap_para_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 didi_xmap_para_plot <- didi_xmap_para_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 didi_xmap_para_plot
 #fig <- ggplotly()
@@ -238,7 +238,7 @@ para_xmap_didi_plot <- ggplot(para_xmap_didi_res) + geom_line(size = 1,
 															  aes(x = lib_size, y = ParaXmapDidi_actual, colour = "ParaXmapDidi_actual"))
 para_xmap_didi_plot <- para_xmap_didi_plot + geom_ribbon(alpha = 0.5, 
 														 aes(x = lib_size, ymin = ParaXmapDidi_lower, ymax = ParaXmapDidi_upper, fill = "ParaXmapDidi_95%CI"))
-para_xmap_didi_plot <- para_xmap_didi_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+para_xmap_didi_plot <- para_xmap_didi_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 para_xmap_didi_plot <- para_xmap_didi_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 para_xmap_didi_plot
 #fig <- ggplotly()
@@ -296,7 +296,7 @@ didi_xmap_para_plot <- ggplot(didi_xmap_para_res) + geom_line(size = 1,
 															  aes(x = lib_size, y = DidiXmapPara_actual, colour = "DidiXmapPara_actual"))
 didi_xmap_para_plot <- didi_xmap_para_plot + geom_ribbon(alpha = 0.5, 
 														 aes(x = lib_size, ymin = DidiXmapPara_lower, ymax = DidiXmapPara_upper, fill = "DidiXmapPara_95%CI"))
-didi_xmap_para_plot <- didi_xmap_para_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+didi_xmap_para_plot <- didi_xmap_para_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 didi_xmap_para_plot <- didi_xmap_para_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 didi_xmap_para_plot
 #fig <- ggplotly()
@@ -404,7 +404,7 @@ para_xmap_didi_plot <- ggplot(para_xmap_didi_res) + geom_line(size = 1,
 															  aes(x = lib_size, y = ParaXmapDidi_actual, colour = "ParaXmapDidi_actual"))
 para_xmap_didi_plot <- para_xmap_didi_plot + geom_ribbon(alpha = 0.5, 
 														 aes(x = lib_size, ymin = ParaXmapDidi_lower, ymax = ParaXmapDidi_upper, fill = "ParaXmapDidi_95%CI"))
-para_xmap_didi_plot <- para_xmap_didi_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+para_xmap_didi_plot <- para_xmap_didi_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 para_xmap_didi_plot <- para_xmap_didi_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 para_xmap_didi_plot
 #fig <- ggplotly()
@@ -462,7 +462,7 @@ didi_xmap_para_plot <- ggplot(didi_xmap_para_res) + geom_line(size = 1,
 															  aes(x = lib_size, y = DidiXmapPara_actual, colour = "DidiXmapPara_actual"))
 didi_xmap_para_plot <- didi_xmap_para_plot + geom_ribbon(alpha = 0.5, 
 														 aes(x = lib_size, ymin = DidiXmapPara_lower, ymax = DidiXmapPara_upper, fill = "DidiXmapPara_95%CI"))
-didi_xmap_para_plot <- didi_xmap_para_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+didi_xmap_para_plot <- didi_xmap_para_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 didi_xmap_para_plot <- didi_xmap_para_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 didi_xmap_para_plot
 #fig <- ggplotly()

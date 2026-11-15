@@ -73,7 +73,7 @@ write.csv(list_raw, "rho_raw.csv")
 list_raw %>% 
   ggplot(aes(x = Byx, y = Ry, fill = RhoYy)) +
   geom_tile() +
-  scale_fill_gradientn(colours=c("darkcyan", "grey90","darkorenge"),limits=c(0,5)) +
+  scale_fill_gradientn(colours=c("#0072B2", "grey90","#D55E00"),limits=c(0,5)) +
   theme_bw() +
   labs(x = expression(paste(beta[21])), y = expression(paste({r[2]}))) +
   theme(text=element_text(size = 20, family = "Arial"),
@@ -118,7 +118,7 @@ write.csv(list_com, "rho_com.csv")
 list_com %>% 
   ggplot(aes(x = Byx, y = Ry, fill = RhoYy)) +
   geom_tile() +
-  scale_fill_gradientn(colours=c("darkcyan", "grey90","darkorenge"),limits=c(0,5)) +
+  scale_fill_gradientn(colours=c("#0072B2", "grey90","#D55E00"),limits=c(0,5)) +
   theme_bw() +
   labs(x = expression(paste(beta[21])), y = expression(paste({r[2]}))) +
   theme(text=element_text(size = 20, family = "Arial"),
@@ -164,7 +164,7 @@ write.csv(list_rlr, "rho_rlr.csv")
 list_rlr %>% 
   ggplot(aes(x = Byx, y = Ry, fill = RhoYy)) +
   geom_tile() +
-  scale_fill_gradientn(colours=c("darkcyan", "grey90","darkorenge"),limits=c(0,5)) +
+  scale_fill_gradientn(colours=c("#0072B2", "grey90","#D55E00"),limits=c(0,5)) +
   theme_bw() +
   labs(x = expression(paste(beta[21])), y = expression(paste({r[2]}))) +
   theme(text=element_text(size = 20, family = "Arial"),

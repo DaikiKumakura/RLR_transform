@@ -83,7 +83,7 @@ gna_xmap_clo_plot <- ggplot(gna_xmap_clo_res) + geom_line(size = 1,
 														  aes(x = lib_size, y = GnaXmapClo_actual, colour = "GnaXmapClo_actual"))
 gna_xmap_clo_plot <- gna_xmap_clo_plot + geom_ribbon(alpha = 0.5, 
 													 aes(x = lib_size, ymin = GnaXmapClo_lower, ymax = GnaXmapClo_upper, fill = "GnaXmapClo_95%CI"))
-gna_xmap_clo_plot <- gna_xmap_clo_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+gna_xmap_clo_plot <- gna_xmap_clo_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 gna_xmap_clo_plot <- gna_xmap_clo_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 gna_xmap_clo_plot
 #fig <- ggplotly()
@@ -140,7 +140,7 @@ clo_xmap_gna_plot <- ggplot(clo_xmap_gna_res) + geom_line(size = 1,
 														  aes(x = lib_size, y = CloXmapGna_actual, colour = "CloXmapGna_actual"))
 clo_xmap_gna_plot <- clo_xmap_gna_plot + geom_ribbon(alpha = 0.5, 
 													 aes(x = lib_size, ymin = CloXmapGna_lower, ymax = CloXmapGna_upper, fill = "CloXmapGna_95%CI"))
-clo_xmap_gna_plot <- clo_xmap_gna_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+clo_xmap_gna_plot <- clo_xmap_gna_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 clo_xmap_gna_plot <- clo_xmap_gna_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 clo_xmap_gna_plot
 #fig <- ggplotly()
@@ -235,7 +235,7 @@ gna_xmap_clo_plot <- ggplot(gna_xmap_clo_res) + geom_line(size = 1,
 														  aes(x = lib_size, y = GnaXmapClo_actual, colour = "GnaXmapClo_actual"))
 gna_xmap_clo_plot <- gna_xmap_clo_plot + geom_ribbon(alpha = 0.5, 
 													 aes(x = lib_size, ymin = GnaXmapClo_lower, ymax = GnaXmapClo_upper, fill = "GnaXmapClo_95%CI"))
-gna_xmap_clo_plot <- gna_xmap_clo_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+gna_xmap_clo_plot <- gna_xmap_clo_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 gna_xmap_clo_plot <- gna_xmap_clo_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 gna_xmap_clo_plot
 #fig <- ggplotly()
@@ -292,7 +292,7 @@ clo_xmap_gna_plot <- ggplot(clo_xmap_gna_res) + geom_line(size = 1,
 														  aes(x = lib_size, y = CloXmapGna_actual, colour = "CloXmapGna_actual"))
 clo_xmap_gna_plot <- clo_xmap_gna_plot + geom_ribbon(alpha = 0.5, 
 													 aes(x = lib_size, ymin = CloXmapGna_lower, ymax = CloXmapGna_upper, fill = "CloXmapGna_95%CI"))
-clo_xmap_gna_plot <- clo_xmap_gna_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+clo_xmap_gna_plot <- clo_xmap_gna_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 clo_xmap_gna_plot <- clo_xmap_gna_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 clo_xmap_gna_plot
 #fig <- ggplotly()
@@ -384,7 +384,7 @@ bac_xmap_clo_plot <- ggplot(bac_xmap_clo_res) + geom_line(size = 1,
 														  aes(x = lib_size, y = BacXmapClo_actual, colour = "BacXmapClo_actual"))
 bac_xmap_clo_plot <- bac_xmap_clo_plot + geom_ribbon(alpha = 0.5, 
 													 aes(x = lib_size, ymin = BacXmapClo_lower, ymax = BacXmapClo_upper, fill = "BacXmapClo_95%CI"))
-bac_xmap_clo_plot <- bac_xmap_clo_plot + scale_colour_manual("", values = "blue")  + scale_fill_manual("", values = "grey12")
+bac_xmap_clo_plot <- bac_xmap_clo_plot + scale_colour_manual("", values = "#0072B2")  + scale_fill_manual("", values = "grey12")
 bac_xmap_clo_plot <- bac_xmap_clo_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 bac_xmap_clo_plot
 #fig <- ggplotly()
@@ -529,7 +529,7 @@ bac_xmap_clo_plot <- ggplot(bac_xmap_clo_res) + geom_line(size = 1,
 														  aes(x = lib_size, y = BacXmapClo_actual, colour = "BacXmapClo_actual"))
 bac_xmap_clo_plot <- bac_xmap_clo_plot + geom_ribbon(alpha = 0.5, 
 													 aes(x = lib_size, ymin = BacXmapClo_lower, ymax = BacXmapClo_upper, fill = "BacXmapClo_95%CI"))
-bac_xmap_clo_plot <- bac_xmap_clo_plot + scale_colour_manual("", values = "blue")  + scale_fill_manual("", values = "grey12")
+bac_xmap_clo_plot <- bac_xmap_clo_plot + scale_colour_manual("", values = "#0072B2")  + scale_fill_manual("", values = "grey12")
 bac_xmap_clo_plot <- bac_xmap_clo_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 bac_xmap_clo_plot
 #fig <- ggplotly()
@@ -586,7 +586,7 @@ clo_xmap_bac_plot <- ggplot(clo_xmap_bac_res) + geom_line(size = 1,
 														  aes(x = lib_size, y = CloXmapBac_actual, colour = "CloXmapBac_actual"))
 clo_xmap_bac_plot <- clo_xmap_bac_plot + geom_ribbon(alpha = 0.5, 
 													 aes(x = lib_size, ymin = CloXmapBac_lower, ymax = CloXmapBac_upper, fill = "CloXmapBac_95%CI"))
-clo_xmap_bac_plot <- clo_xmap_bac_plot + scale_colour_manual("", values = "blue") + scale_fill_manual("", values = "grey12")
+clo_xmap_bac_plot <- clo_xmap_bac_plot + scale_colour_manual("", values = "#0072B2") + scale_fill_manual("", values = "grey12")
 clo_xmap_bac_plot <- clo_xmap_bac_plot + labs(x = "Library size", y = expression(paste("CMS"(rho))))
 clo_xmap_bac_plot
 #fig <- ggplotly()
