@@ -50,7 +50,7 @@ not a scientific result. The figure scripts `Fig1.R` to `Fig5.R` and `FigS2.R` a
 
 ## Citation
 
-Kumakura, D. *RLR_transform* [Software]. [GitHub repository](https://github.com/DaikiKumakura/RLR_transform).
+Kumakura, D. (n.d.). *RLR_transform* [Computer software]. GitHub. [https://github.com/DaikiKumakura/RLR_transform](https://github.com/DaikiKumakura/RLR_transform)
 
 Related references:
 

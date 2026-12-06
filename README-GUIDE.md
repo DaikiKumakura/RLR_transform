@@ -96,7 +96,7 @@ outside that job.
 
 ## Citation
 
-Kumakura, D. *RLR_transform* [Software]. [GitHub repository](https://github.com/DaikiKumakura/RLR_transform).
+Kumakura, D. (n.d.). *RLR_transform* [Computer software]. GitHub. [https://github.com/DaikiKumakura/RLR_transform](https://github.com/DaikiKumakura/RLR_transform)
 
 Related references:
 
