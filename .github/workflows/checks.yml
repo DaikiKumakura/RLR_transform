@@ -16,6 +16,10 @@ jobs:
       - name: Install pinned legacy rEDM
         shell: Rscript {0}
         run: |
-          install.packages(c('Rcpp','RcppEigen'), repos='https://cloud.r-project.org')
+          # rEDM 0.7.3 requests C++11; RcppEigen 0.5 bundles Eigen headers that require C++14.
+          install.packages('Rcpp', repos='https://cloud.r-project.org')
+          install.packages('https://cran.r-project.org/src/contrib/Archive/RcppEigen/RcppEigen_0.3.4.0.2.tar.gz', repos=NULL, type='source')
+          stopifnot(as.character(packageVersion('RcppEigen')) == '0.3.4.0.2')
           install.packages('https://cran.r-project.org/src/contrib/Archive/rEDM/rEDM_0.7.3.tar.gz', repos=NULL, type='source')
+          stopifnot(as.character(packageVersion('rEDM')) == '0.7.3')
       - run: Rscript smoke.R
